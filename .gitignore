@@ -1,0 +1,12 @@
+﻿backup/
+backups/
+ecgenv/backup/
+ecgenv/backups/
+ecgenv/Include/
+ecgenv/Lib/
+ecgenv/Scripts/
+ecgenv/share/
+ecgenv/pyvenv.cfg
+*.log
+__pycache__/
+.ipynb_checkpoints/
